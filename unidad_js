@@ -1,0 +1,219 @@
+/* /* let altura = 0;
+let base= 0;
+let resultado = 0;
+
+base = prompt("Ingrese la medida de la base");
+altura = prompt("Ingrese la medida de la altura")
+resultado = parseInt(base) + parseInt(altura) + parseInt(base) + parseInt(altura);
+alert("El area del rectangulo es: " + resultado);
+console.log("El perimetro del rectangulo es: " + resultado); */
+/* const clave = 1234
+edad = prompt("cual es tu edad")
+if (edad>= 18){
+    alert("eres mayor de edad puedes ingresar a la pagina")
+    }    else{
+    alert("no eres mayor de edad no puedes ingresar a la pagina")}
+ */
+/* const clave = 22;
+claveingresada = prompt("ingrese la clave: ")
+if (claveingresada === 22){
+    alert("Clave correcta felicidades")
+}else{
+    alert("clave incorrecta prueba mas tarde")
+} */
+/* const nombre = "juan"
+const edad = "14"
+
+let nombreingresado = prompt("ingrese su nombre")
+let edadingresado = prompt("ingrese su edad")
+if(nombreingresado== nombre || edadingresado==edad)
+{
+    alert("usted es juan puede pasar")
+}else{
+    alert("no puedes ingresar")
+} */
+/* let ab =prompt("ingrese la medida del lado1")
+let bc =prompt("ingrese la medida del lado2")
+let ca =prompt("ingrese la medida del lado3")
+if(ab==bc && bc==ca){
+    alert("es un triangulo equilatero")
+}else if(ab===bc || bc===ca || ca===ab){
+    alert("es un triangulo isoseles")
+}
+else{
+    alert("es un triangulo escaleno")
+}; 
+const clave = "22";
+for(let i = 0; i < 10; i=i+1) {
+    const claveingresada = prompt("ingrese la clave: ")
+
+if (claveingresada === clave){
+    alert("Clave correcta felicidades")
+    break;
+}else{
+    alert("clave incorrecta prueba mas tarde")
+}
+}
+ */
+
+/* function cargarpalabras() {
+    let letra = document.getElementById("letra").value;
+    let nombre = document.getElementById("nombre").value;
+    let cosas = document.getElementById("cosas").value;
+    let color = document.getElementById("color").value;
+    let mundi = document.getElementById("mundi").value;
+    let animales  = document.getElementById("animales").value;
+    let comida = document.getElementById("comida").value;
+    let parrafo = document.createElement("tr")
+    parrafo.innerHTML =  `<td>${letra}</td>
+                        <td>${nombre}</td>
+                        <td>${cosas}</td>
+                        <td>${color}</td>
+                        <td>${mundi}</td>
+                        <td>${animales}</td>
+                        <td>${comida}</td>
+                        <td><input></td>`;
+    document.getElementById("tabla").appendChild(parrafo)
+}
+let boton = document.getElementById("btningresar")
+boton.addEventListener("click", cargarpalabras) */
+/* let totalPuntos = 0;
+
+function cargarpalabras(event) {
+  event.preventDefault();
+
+  let letra = document.getElementById("letra").value;
+  let nombre = document.getElementById("nombre").value;
+  let cosas = document.getElementById("cosas").value;
+  let color = document.getElementById("color").value;
+  let mundi = document.getElementById("mundi").value;
+  let animales = document.getElementById("animales").value;
+  let comida = document.getElementById("comida").value;
+
+  let fila = document.createElement("tr");
+
+  fila.innerHTML = `
+    <td>${letra}</td>
+    <td>${nombre}</td>
+    <td>${cosas}</td>
+    <td>${color}</td>
+    <td>${mundi}</td>
+    <td>${animales}</td>
+    <td>${comida}</td>
+    <td><input type="number" class="input-puntos" min="0" value="0"></td>
+  `;
+
+  document.getElementById("tabla").appendChild(fila);
+
+  // Escuchar cambios en el input de puntos
+  const inputPuntos = fila.querySelector(".input-puntos");
+  inputPuntos.addEventListener("input", actualizarPuntosTotales);
+}
+
+function actualizarPuntosTotales() {
+  const inputs = document.querySelectorAll(".input-puntos");
+  let suma = 0;
+  inputs.forEach(input => {
+    const val = parseInt(input.value);
+    if (!isNaN(val)) {
+      suma += val;
+    }
+  });
+
+  document.getElementById("puntos-totales").textContent = suma;
+}
+
+let boton = document.getElementById("btningresar");
+boton.addEventListener("click", cargarpalabras);
+
+let nombre= prompt("ingrese su nombre")
+alert ("su nombre es " + nombre)
+if (nombre != "maxi") {
+    console.log("genial")
+} else {
+    console.error("muy mal persona no grata")
+}
+    /* let totalausentes = 0;
+let totalpresentes = 0;
+for (let i = 0; i <6; i = i + 1) {
+let nombre = prompt("ingrese el nombre del alumno")
+let asistencia = prompt("ingrese 0 si esta ausente y 1 si esta precente")
+if (asistencia == 1) {
+    console.log ("el alumno " + nombre + " esta  presente")
+    totalpresentes = totalpresentes + 1
+    console.log("total presentes " + totalpresentes)
+}
+if( asistencia == 0){
+    console.error ("el alumno " + nombre + " esta ausente")
+    totalausentes = totalausentes + 1
+    console.log("total de ausentes " + totalausentes)
+}
+}
+    console.log("total presentes " + totalpresentes)
+    console.log("total de ausentes " + totalausentes) */
+/* if (asistencia = 0) {
+    console.log ("el alumno " + nombre + " esta " + asistencia)
+}else{
+    console.error ("el alumno " + nombre + " esta ausente")
+} 
+    
+let precio = 0
+let total = 0
+for (let i = 0; i < 10 ; i = i + 1) {
+    precio = parseInt(prompt("ingrese el precio del producto"))
+    total = total + precio
+    if (total > 50) {
+    console.error("estas gastando de mas")
+    break
+}
+}
+
+console.log("su total es de " + total)
+
+let condition = true
+while (condition) {
+  let alumnos = prompt(" ingrese el nombre del alumno")
+  let asistencia = prompt(" ingrese 0 ausente 1 oresente y 2 no ingresar mas")
+if (asistencia == 1) {
+    console.log ("el alumno " + nombre + " esta  presente")
+}
+if( asistencia == 0){
+    console.error ("el alumno " + nombre + " esta ausente")
+}else
+    condition = false
+}
+
+let n1 = 0
+let n2 = 0
+let res = 0
+function pedirnum1() {
+    n1 = prompt("ingrese un numero")
+    n2 = prompt("ingrese otro numero")
+}
+function sumar() {
+    res = parseInt(n1) + parseInt(n2)
+    alert("el resultado de la suma es " + res)
+}
+function restar() {
+    res = parseInt(n1) - parseInt(n2)
+    alert("el resultado de la resta es " + res)
+}
+function multiplicacion() {
+    res = parseInt(n1) * parseInt(n2)
+    alert("el resultado de la multiplicacion es " + res)
+}
+function divicion() {
+    res = parseInt(n1) / parseInt(n2)
+    alert("el resultado de la divicion es " + res)
+}
+*/
+ 
+/* function tabla(numero) {
+    for (let i = 0;i  < 11; i = i + 1) {
+    console.log(numero*i)
+    
+}
+} *
+const tabla = () =>{
+
+}*/
